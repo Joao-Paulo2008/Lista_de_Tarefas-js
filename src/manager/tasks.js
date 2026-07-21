@@ -16,7 +16,7 @@ const tasks = new Map(parsed.map(task => [task.name, task]))
 export const taskManager = {
     tasks,
     save(){
-        const data = this.toArray
+        const data = this.toArray()
         writeFileSync(filePath, JSON.stringify(data, null, 2), "utf-8")
     },
     create(task){

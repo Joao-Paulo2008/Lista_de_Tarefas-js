@@ -1,4 +1,5 @@
 import { isCancel, outro, select } from "@clack/prompts";
+import { createtaskMenu } from "./create.js";
 
 export async function mainMenu() {
     
@@ -16,8 +17,7 @@ export async function mainMenu() {
 
      switch(option){
         case "create": {
-            
-
+            createtaskMenu();
             return
         }
         case "list": {
