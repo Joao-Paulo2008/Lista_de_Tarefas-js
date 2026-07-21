@@ -1,5 +1,6 @@
 import { isCancel, outro, select } from "@clack/prompts";
 import { createtaskMenu } from "./create.js";
+import { listTaskMenu } from "./list.js";
 
 export async function mainMenu() {
     
@@ -21,8 +22,7 @@ export async function mainMenu() {
             return
         }
         case "list": {
-
-
+            listTaskMenu();
             return
         }
         default: {
